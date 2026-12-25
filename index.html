@@ -40,12 +40,12 @@
 
       <!-- Desktop Actions -->
       <div class="hidden md:flex items-center gap-5">
-        <a href="https://app.brillsign.com/login" class="text-[13px] font-medium text-[#555552] hover:text-[#0E0E0E] transition-colors py-2">
+        <button type="button" data-modal="signin" class="open-modal-btn text-[13px] font-medium text-[#555552] hover:text-[#0E0E0E] transition-colors py-2">
           Sign in
-        </a>
-        <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-9 px-4 bg-[#0E0E0E] text-white text-[13px] font-medium hover:bg-[#262626] transition-colors">
+        </button>
+        <button type="button" data-modal="trial" class="open-modal-btn inline-flex items-center justify-center h-9 px-4 bg-[#0E0E0E] text-white text-[13px] font-medium hover:bg-[#262626] transition-colors">
           Start free
-        </a>
+        </button>
       </div>
 
       <!-- Mobile Menu Toggle -->
@@ -76,12 +76,12 @@
           <li><a href="#pillars" data-nav-tab="3" class="mobile-link nav-pillar-link block py-3 border-b border-[#E4E4E0]">04 Security</a></li>
         </ul>
         <div class="mt-5 flex flex-col gap-2.5">
-          <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-11 bg-[#0E0E0E] text-white text-sm font-medium">
+          <button type="button" data-modal="trial" class="open-modal-btn mobile-link inline-flex items-center justify-center h-11 bg-[#0E0E0E] text-white text-sm font-medium">
             Start free trial
-          </a>
-          <a href="https://app.brillsign.com/login" class="inline-flex items-center justify-center h-11 border border-[#C8C8C2] text-[#0E0E0E] text-sm font-medium">
+          </button>
+          <button type="button" data-modal="signin" class="open-modal-btn mobile-link inline-flex items-center justify-center h-11 border border-[#C8C8C2] text-[#0E0E0E] text-sm font-medium">
             Sign in
-          </a>
+          </button>
         </div>
       </nav>
     </div>
@@ -111,12 +111,12 @@
               Zero-knowledge signing with decentralised storage. Legally binding everywhere.
             </p>
             <div class="mt-7 flex flex-wrap items-center gap-3">
-              <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-11 px-6 bg-[#0E0E0E] text-white text-sm font-medium hover:bg-[#262626] transition-colors">
+              <button type="button" data-modal="trial" class="open-modal-btn inline-flex items-center justify-center h-11 px-6 bg-[#0E0E0E] text-white text-sm font-medium hover:bg-[#262626] transition-colors">
                 Start free trial
-              </a>
-              <a href="https://www.brillsign.com/contact" class="inline-flex items-center justify-center h-11 px-6 border border-[#C8C8C2] text-[#0E0E0E] text-sm font-medium hover:border-[#0E0E0E] transition-colors">
+              </button>
+              <button type="button" data-modal="demo" class="open-modal-btn inline-flex items-center justify-center h-11 px-6 border border-[#C8C8C2] text-[#0E0E0E] text-sm font-medium hover:border-[#0E0E0E] transition-colors">
                 Demo
-              </a>
+              </button>
             </div>
           </div>
         </div>
@@ -384,12 +384,12 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-3">
-          <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-12 px-7 bg-white text-[#0E0E0E] text-sm font-medium hover:bg-[#F4F4F2] transition-colors">
+          <button type="button" data-modal="trial" class="open-modal-btn inline-flex items-center justify-center h-12 px-7 bg-white text-[#0E0E0E] text-sm font-medium hover:bg-[#F4F4F2] transition-colors">
             Start free trial
-          </a>
-          <a href="https://www.brillsign.com/contact" class="inline-flex items-center justify-center h-12 px-7 border border-[#555552] text-white text-sm font-medium hover:border-white transition-colors">
+          </button>
+          <button type="button" data-modal="demo" class="open-modal-btn inline-flex items-center justify-center h-12 px-7 border border-[#555552] text-white text-sm font-medium hover:border-white transition-colors">
             Book a demo
-          </a>
+          </button>
         </div>
       </div>
     </section>
@@ -405,13 +405,72 @@
 
       <nav aria-label="Legal">
         <ul class="flex flex-wrap items-center gap-6">
-          <li><a href="https://www.brillsign.com/privacy" class="hover:text-[#0E0E0E] transition-colors">Privacy</a></li>
-          <li><a href="https://www.brillsign.com/terms" class="hover:text-[#0E0E0E] transition-colors">Terms</a></li>
-          <li><a href="https://www.brillsign.com/security" class="hover:text-[#0E0E0E] transition-colors">Security</a></li>
-          <li><a href="https://www.brillsign.com/contact" class="hover:text-[#0E0E0E] transition-colors">Contact</a></li>
+          <li><a href="#pillars" data-nav-tab="2" class="nav-pillar-link hover:text-[#0E0E0E] transition-colors">Privacy</a></li>
+          <li><a href="#pillars" data-nav-tab="3" class="nav-pillar-link hover:text-[#0E0E0E] transition-colors">Security</a></li>
+          <li><button type="button" data-modal="demo" class="open-modal-btn hover:text-[#0E0E0E] transition-colors">Contact</button></li>
         </ul>
       </nav>
     </div>
   </footer>
+
+  <!-- Native Modal Dialog (keeps all actions inside this demo) -->
+  <dialog id="action-modal" aria-labelledby="modal-title" class="p-0 bg-white border border-[#0E0E0E] w-[calc(100%-2rem)] max-w-md m-auto">
+    <div class="p-6 sm:p-8">
+      <div class="flex items-start justify-between gap-4 pb-5 border-b border-[#E4E4E0]">
+        <div>
+          <p id="modal-eyebrow" class="font-mono-tech text-[10px] uppercase tracking-[0.15em] text-[#D9381E] mb-2">
+            30-Day Free Trial
+          </p>
+          <h2 id="modal-title" class="text-2xl font-semibold tracking-[-0.03em] text-[#0E0E0E]">
+            Start signing privately.
+          </h2>
+        </div>
+
+        <button
+          type="button"
+          id="close-modal-btn"
+          class="inline-flex items-center justify-center w-9 h-9 border border-[#E4E4E0] text-[#0E0E0E] hover:border-[#0E0E0E] transition-colors"
+          aria-label="Close dialog"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M4 4l8 8M12 4l-8 8" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="modal-form" class="mt-6 space-y-4">
+        <div>
+          <label for="modal-email" class="block font-mono-tech text-[11px] uppercase tracking-wider text-[#555552] mb-2">
+            Work Email
+          </label>
+          <input
+            type="email"
+            id="modal-email"
+            name="email"
+            inputmode="email"
+            autocomplete="email"
+            placeholder="name@company.com"
+            required
+            class="w-full h-11 px-3.5 border border-[#C8C8C2] bg-white text-sm text-[#0E0E0E] placeholder:text-[#8A8A85]"
+          >
+        </div>
+
+        <button
+          type="submit"
+          id="modal-submit-btn"
+          class="w-full h-11 bg-[#0E0E0E] text-white text-sm font-medium hover:bg-[#262626] transition-colors"
+        >
+          Continue
+        </button>
+      </form>
+
+      <div id="modal-success" class="hidden mt-6 p-4 bg-[#F4F4F2] border border-[#E4E4E0]" role="status" aria-live="polite">
+        <p class="font-mono-tech text-[11px] uppercase tracking-wider text-[#D9381E]">Confirmed</p>
+        <p id="modal-success-text" class="mt-1.5 text-sm text-[#0E0E0E]"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
 </body>
 </html>

@@ -15,9 +15,14 @@ body {
 }
 
 /* Accessible keyboard focus outline */
-:where(a:any-link, button, [tabindex]):focus-visible {
+:where(a:any-link, button, input, [tabindex]):focus-visible {
   outline: 2px solid #d9381e;
   outline-offset: 3px;
+}
+
+/* Native dialog backdrop (flat, no gradient) */
+dialog::backdrop {
+  background-color: rgba(14, 14, 14, 0.55);
 }
 
 .skip-link:where(:not(:focus-within, :active)) {
