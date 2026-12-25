@@ -281,6 +281,70 @@
               </svg>
             </div>
           </div>
+
+          <!-- Panel 03: Document Privacy -->
+          <div id="panel-2" role="tabpanel" aria-labelledby="tab-2" class="pillar-panel hidden grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 p-8 sm:p-12 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#E4E4E0]">
+              <div>
+                <p class="font-mono-tech text-[10px] uppercase tracking-[0.15em] text-[#D9381E] mb-4">Pillar 03 · End-to-End</p>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0E0E0E] leading-tight">
+                  Readable only by signers.
+                </h2>
+                <p class="mt-4 text-sm leading-relaxed text-[#555552] max-w-xs">
+                  Agreements stay confidential from draft to archive—never indexed, scanned, or mined.
+                </p>
+              </div>
+              <p class="mt-10 font-mono-tech text-[11px] text-[#8A8A85] uppercase tracking-wider">
+                Access policy: Signatories only
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 p-8 sm:p-12 blueprint-grid flex items-center justify-center min-h-[300px]">
+              <svg class="w-full max-w-md h-auto" viewBox="0 0 420 180" fill="none" aria-hidden="true">
+                <rect x="40" y="24" width="340" height="40" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.25"/>
+                <text x="60" y="48" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="11">01 · SENDER</text>
+                <text x="290" y="48" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">DECRYPT ✓</text>
+
+                <rect x="40" y="72" width="340" height="40" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.25"/>
+                <text x="60" y="96" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="11">02 · SIGNERS</text>
+                <text x="290" y="96" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">DECRYPT ✓</text>
+
+                <rect x="40" y="120" width="340" height="40" fill="#0E0E0E"/>
+                <text x="60" y="144" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="11">03 · THIRD PARTIES</text>
+                <text x="290" y="144" fill="#D9381E" font-family="JetBrains Mono, monospace" font-size="10">BLOCKED ✕</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Panel 04: Security -->
+          <div id="panel-3" role="tabpanel" aria-labelledby="tab-3" class="pillar-panel hidden grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 p-8 sm:p-12 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#E4E4E0]">
+              <div>
+                <p class="font-mono-tech text-[10px] uppercase tracking-[0.15em] text-[#D9381E] mb-4">Pillar 04 · SHA-256</p>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0E0E0E] leading-tight">
+                  Sealed and verifiable.
+                </h2>
+                <p class="mt-4 text-sm leading-relaxed text-[#555552] max-w-xs">
+                  Every completed signature is locked with an immutable tamper-evident hash and audit trail.
+                </p>
+              </div>
+              <p class="mt-10 font-mono-tech text-[11px] text-[#8A8A85] uppercase tracking-wider">
+                Compliance: ESIGN · UETA · eIDAS
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 p-8 sm:p-12 blueprint-grid flex items-center justify-center min-h-[300px]">
+              <svg class="w-full max-w-md h-auto" viewBox="0 0 420 180" fill="none" aria-hidden="true">
+                <rect x="30" y="26" width="360" height="128" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.5"/>
+                <text x="52" y="54" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="9">CRYPTOGRAPHIC SEAL · SHA-256</text>
+                <line x1="52" y1="68" x2="368" y2="68" stroke="#E4E4E0" stroke-width="1"/>
+                <text x="52" y="96" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="11">e3b0c44298fc1c149afbf4c8996fb924</text>
+                <text x="52" y="114" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="10">TIMESTAMP · 2026-12-25T13:40:00Z</text>
+                <rect x="52" y="126" width="84" height="18" fill="#D9381E"/>
+                <text x="64" y="138" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9">VERIFIED</text>
+              </svg>
+            </div>
+          </div>
         </div>
       </div>
     </section>
