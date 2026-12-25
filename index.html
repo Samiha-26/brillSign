@@ -203,6 +203,84 @@
 
         <!-- Pillar Panels Container -->
         <div class="border-x border-b border-[#C8C8C2] bg-white">
+          <!-- Panel 01: Zero-Knowledge Mode -->
+          <div id="panel-0" role="tabpanel" aria-labelledby="tab-0" class="pillar-panel grid grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 p-8 sm:p-12 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#E4E4E0]">
+              <div>
+                <p class="font-mono-tech text-[10px] uppercase tracking-[0.15em] text-[#D9381E] mb-4">Pillar 01 · AES-256-GCM</p>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0E0E0E] leading-tight">
+                  Keys never leave your device.
+                </h2>
+                <p class="mt-4 text-sm leading-relaxed text-[#555552] max-w-xs">
+                  Encryption runs locally in your browser before a single byte is transmitted.
+                </p>
+              </div>
+              <p class="mt-10 font-mono-tech text-[11px] text-[#8A8A85] uppercase tracking-wider">
+                Server access: 0 bytes plaintext
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 p-8 sm:p-12 blueprint-grid flex items-center justify-center min-h-[300px]">
+              <svg class="w-full max-w-md h-auto" viewBox="0 0 420 180" fill="none" aria-hidden="true">
+                <rect x="16" y="34" width="124" height="112" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.5"/>
+                <text x="32" y="60" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="9">CLIENT DEVICE</text>
+                <rect x="32" y="76" width="92" height="24" fill="#F4F4F2" stroke="#0E0E0E" stroke-width="1"/>
+                <text x="44" y="92" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">NDA.PDF</text>
+                <rect x="32" y="112" width="52" height="18" fill="#D9381E"/>
+                <text x="41" y="124" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="9">KEY</text>
+
+                <line x1="140" y1="90" x2="280" y2="90" stroke="#0E0E0E" stroke-width="1.25" stroke-dasharray="4 4"/>
+                <rect x="180" y="74" width="60" height="32" fill="#FFFFFF" stroke="#D9381E" stroke-width="1.25"/>
+                <text x="191" y="94" fill="#D9381E" font-family="JetBrains Mono, monospace" font-size="10">AES256</text>
+
+                <rect x="280" y="34" width="124" height="112" fill="#0E0E0E" stroke="#0E0E0E" stroke-width="1.5"/>
+                <text x="296" y="60" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="9">BRILLSIGN</text>
+                <text x="296" y="88" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10">9f86d081c4</text>
+                <text x="296" y="104" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="10">e3b0c44298</text>
+                <text x="296" y="128" fill="#D9381E" font-family="JetBrains Mono, monospace" font-size="9">NO KEY HELD</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Panel 02: Decentralised Storage -->
+          <div id="panel-1" role="tabpanel" aria-labelledby="tab-1" class="pillar-panel hidden grid-cols-1 lg:grid-cols-12">
+            <div class="lg:col-span-5 p-8 sm:p-12 flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-[#E4E4E0]">
+              <div>
+                <p class="font-mono-tech text-[10px] uppercase tracking-[0.15em] text-[#D9381E] mb-4">Pillar 02 · Sharded Network</p>
+                <h2 class="text-3xl sm:text-4xl font-semibold tracking-[-0.03em] text-[#0E0E0E] leading-tight">
+                  No central point of failure.
+                </h2>
+                <p class="mt-4 text-sm leading-relaxed text-[#555552] max-w-xs">
+                  Encrypted files split into cryptographic shards distributed across independent nodes.
+                </p>
+              </div>
+              <p class="mt-10 font-mono-tech text-[11px] text-[#8A8A85] uppercase tracking-wider">
+                Topology: 4+ sovereign nodes
+              </p>
+            </div>
+
+            <div class="lg:col-span-7 p-8 sm:p-12 blueprint-grid flex items-center justify-center min-h-[300px]">
+              <svg class="w-full max-w-md h-auto" viewBox="0 0 420 180" fill="none" aria-hidden="true">
+                <rect x="20" y="64" width="90" height="52" fill="#0E0E0E"/>
+                <text x="34" y="88" fill="#FFFFFF" font-family="JetBrains Mono, monospace" font-size="10">CIPHER</text>
+                <text x="34" y="104" fill="#8A8A85" font-family="JetBrains Mono, monospace" font-size="9">SHARDING</text>
+
+                <path d="M110 90H170M170 30V150M170 30H240M170 70H240M170 110H240M170 150H240" stroke="#0E0E0E" stroke-width="1.25"/>
+
+                <rect x="240" y="16" width="150" height="28" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.25"/>
+                <text x="254" y="34" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">NODE 01 · ZURICH</text>
+
+                <rect x="240" y="56" width="150" height="28" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.25"/>
+                <text x="254" y="74" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">NODE 02 · FRANKFURT</text>
+
+                <rect x="240" y="96" width="150" height="28" fill="#FFFFFF" stroke="#D9381E" stroke-width="1.25"/>
+                <text x="254" y="114" fill="#D9381E" font-family="JetBrains Mono, monospace" font-size="10">NODE 03 · SINGAPORE</text>
+
+                <rect x="240" y="136" width="150" height="28" fill="#FFFFFF" stroke="#0E0E0E" stroke-width="1.25"/>
+                <text x="254" y="154" fill="#0E0E0E" font-family="JetBrains Mono, monospace" font-size="10">NODE 04 · TOKYO</text>
+              </svg>
+            </div>
+          </div>
         </div>
       </div>
     </section>
