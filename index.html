@@ -16,6 +16,77 @@
 </head>
 <body class="bg-white text-[#0E0E0E] antialiased selection:bg-[#0E0E0E] selection:text-white">
   <a href="#main-heading" class="skip-link">Skip to main content</a>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white border-b border-[#E4E4E0]">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-5 h-5 border border-[#0E0E0E] inline-flex items-center justify-center" aria-hidden="true">
+          <span class="w-1.5 h-1.5 bg-[#D9381E]"></span>
+        </span>
+        <span class="text-[15px] font-semibold tracking-tight text-[#0E0E0E]">BrillSign</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav aria-label="Primary" class="hidden md:block">
+        <ul class="flex items-center gap-8 font-mono-tech text-[11px] uppercase tracking-wider text-[#555552]">
+          <li><a href="#pillars" data-nav-tab="0" class="nav-pillar-link py-2 hover:text-[#0E0E0E] transition-colors">01 Zero-Knowledge</a></li>
+          <li><a href="#pillars" data-nav-tab="1" class="nav-pillar-link py-2 hover:text-[#0E0E0E] transition-colors">02 Storage</a></li>
+          <li><a href="#pillars" data-nav-tab="2" class="nav-pillar-link py-2 hover:text-[#0E0E0E] transition-colors">03 Privacy</a></li>
+          <li><a href="#pillars" data-nav-tab="3" class="nav-pillar-link py-2 hover:text-[#0E0E0E] transition-colors">04 Security</a></li>
+        </ul>
+      </nav>
+
+      <!-- Desktop Actions -->
+      <div class="hidden md:flex items-center gap-5">
+        <a href="https://app.brillsign.com/login" class="text-[13px] font-medium text-[#555552] hover:text-[#0E0E0E] transition-colors py-2">
+          Sign in
+        </a>
+        <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-9 px-4 bg-[#0E0E0E] text-white text-[13px] font-medium hover:bg-[#262626] transition-colors">
+          Start free
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="md:hidden inline-flex items-center justify-center w-10 h-10 -mr-2 text-[#0E0E0E]"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Open menu"
+      >
+        <svg id="icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M4 8h16M4 16h16" stroke-linecap="square"/>
+        </svg>
+        <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" stroke-linecap="square"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[#E4E4E0] bg-white">
+      <nav aria-label="Mobile" class="px-6 py-5">
+        <ul class="flex flex-col font-mono-tech text-xs uppercase tracking-wider text-[#0E0E0E]">
+          <li><a href="#pillars" data-nav-tab="0" class="mobile-link nav-pillar-link block py-3 border-b border-[#E4E4E0]">01 Zero-Knowledge Mode</a></li>
+          <li><a href="#pillars" data-nav-tab="1" class="mobile-link nav-pillar-link block py-3 border-b border-[#E4E4E0]">02 Decentralised Storage</a></li>
+          <li><a href="#pillars" data-nav-tab="2" class="mobile-link nav-pillar-link block py-3 border-b border-[#E4E4E0]">03 Document Privacy</a></li>
+          <li><a href="#pillars" data-nav-tab="3" class="mobile-link nav-pillar-link block py-3 border-b border-[#E4E4E0]">04 Security</a></li>
+        </ul>
+        <div class="mt-5 flex flex-col gap-2.5">
+          <a href="https://app.brillsign.com/onboarding?offer=trial" class="inline-flex items-center justify-center h-11 bg-[#0E0E0E] text-white text-sm font-medium">
+            Start free trial
+          </a>
+          <a href="https://app.brillsign.com/login" class="inline-flex items-center justify-center h-11 border border-[#C8C8C2] text-[#0E0E0E] text-sm font-medium">
+            Sign in
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
   <main></main>
 </body>
 </html>
